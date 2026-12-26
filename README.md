@@ -1,5 +1,3 @@
-# novabank-data-quality-audit
-Projet d'audit de qualité et de gouvernance des données bancaires — PostgreSQL, Excel, Power BI et RGPD.
 # NovaBank — Audit de qualité des données
 
 ## Présentation
@@ -25,6 +23,7 @@ L'objectif est d'analyser les données de 10 000 clients d'une banque fictive af
 
 ## Résultats
 
+La conformité des dossiers est évaluée selon les règles métier contrôlées pendant l'audit.
 - 842 occurrences d'anomalies détectées.
 - 93,22 % de dossiers conformes.
 - 6,78 % de dossiers non conformes.
