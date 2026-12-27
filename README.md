@@ -28,7 +28,17 @@ La conformité des dossiers est évaluée selon les règles métier contrôlées
 - 93,22 % de dossiers conformes.
 - 6,78 % de dossiers non conformes.
 
-## Avancement
+## Tableau de bord Power BI
+
+J'ai réalisé un tableau de bord pour visualiser les résultats de l'audit de qualité des données.
+
+Il présente :
+- Le nombre total de clients et de clients uniques.
+- Le nombre d'âges invalides.
+- La répartition des anomalies par champ et par dimension de qualité.
+- Le taux de conformité et de non-conformité des dossiers clients.
+
+J'ai également utilisé le langage DAX pour créer des mesures et calculer des indicateurs.
 
 Le projet est encore en cours. Les prochaines étapes concernent la création d'un tableau de bord Power BI, la gouvernance des données et le RGPD.
 
