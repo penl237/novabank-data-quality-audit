@@ -80,7 +80,7 @@ Il constitue une première expérience pratique dans le domaine de la qualité e
 
 ## Statut du projet
 
-**Projet terminé — Décembre 2026.**
+**Projet terminé — 29 Décembre 2026.**
 
 Les actions correctives et préventives proposées constituent des recommandations et n'ont pas été mises en œuvre.
 
