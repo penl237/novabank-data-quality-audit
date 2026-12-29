@@ -85,9 +85,3 @@ Il constitue une première expérience pratique dans le domaine de la qualité e
 Les actions correctives et préventives proposées constituent des recommandations et n'ont pas été mises en œuvre.
 
 **Toutes les données utilisées dans ce projet sont fictives.**
-
-Le projet est encore en cours. Les prochaines étapes concernent la création d'un tableau de bord Power BI, la gouvernance des données et le RGPD.
-
-Ce projet me permet de mettre en pratique mes connaissances et de développer mes compétences en Data Quality et Data Governance.
-
-**Toutes les données utilisées sont fictives.**
